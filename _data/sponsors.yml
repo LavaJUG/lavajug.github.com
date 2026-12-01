@@ -82,3 +82,7 @@ be-ys-cloud:
   url: https://www.be-ys.cloud/
   logo: /assets/images/subvention/logo-be-ys-cloud.png
   premium: true  
+jobrunr:
+  url: https://www.jobrunr.io/
+  logo: /assets/images/subvention/logo-jobrunr.png
+  premium: false    
